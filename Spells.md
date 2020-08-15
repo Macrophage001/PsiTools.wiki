@@ -1,5 +1,3 @@
-# Quick Introduction:
-
 ## Tricks
 **Recall** Teleports the target to the given position
 
